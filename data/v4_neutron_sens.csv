@@ -1,0 +1,337 @@
+sensitivity,energy_MeV,cutoff_eV,weight,distance,overlap,peak_edge_eV,proton_retention
+0-15 um vs 5-20 um (SRIM-only),3,90,Count,0.497848,0.502152,500.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),3,90,Kinetic energy,0.595412,0.404588,50000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),3,90,NRT,0.586442,0.413558,20000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),3,90,arc,0.634789,0.365211,2000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),3,5000,Count,0.234086,0.765914,50000.0,0.017640
+0-15 um vs 5-20 um (SRIM-only),3,5000,Kinetic energy,0.643579,0.356421,50000.0,0.388904
+0-15 um vs 5-20 um (SRIM-only),3,5000,NRT,0.628494,0.371506,50000.0,0.340263
+0-15 um vs 5-20 um (SRIM-only),3,5000,arc,0.561888,0.438112,50000.0,0.136497
+0-15 um vs 5-20 um (SRIM-only),3,10000,Count,0.375344,0.624656,50000.0,0.008104
+0-15 um vs 5-20 um (SRIM-only),3,10000,Kinetic energy,0.688138,0.311862,50000.0,0.278295
+0-15 um vs 5-20 um (SRIM-only),3,10000,NRT,0.677322,0.322678,50000.0,0.240542
+0-15 um vs 5-20 um (SRIM-only),3,10000,arc,0.636121,0.363879,50000.0,0.087999
+0-15 um vs 5-20 um (Hybrid),3,90,Count,0.497848,0.502152,500.0,1.000000
+0-15 um vs 5-20 um (Hybrid),3,90,Kinetic energy,0.595412,0.404588,50000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),3,90,NRT,0.586442,0.413558,20000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),3,90,arc,0.634789,0.365211,2000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),3,5000,Count,0.234086,0.765914,50000.0,0.017640
+0-15 um vs 5-20 um (Hybrid),3,5000,Kinetic energy,0.643579,0.356421,50000.0,0.388904
+0-15 um vs 5-20 um (Hybrid),3,5000,NRT,0.628494,0.371506,50000.0,0.340263
+0-15 um vs 5-20 um (Hybrid),3,5000,arc,0.561888,0.438112,50000.0,0.136497
+0-15 um vs 5-20 um (Hybrid),3,10000,Count,0.375344,0.624656,50000.0,0.008104
+0-15 um vs 5-20 um (Hybrid),3,10000,Kinetic energy,0.688138,0.311862,50000.0,0.278295
+0-15 um vs 5-20 um (Hybrid),3,10000,NRT,0.677322,0.322678,50000.0,0.240542
+0-15 um vs 5-20 um (Hybrid),3,10000,arc,0.636121,0.363879,50000.0,0.087999
+Elastic-only neutron (SRIM-only),3,90,Count,0.438412,0.561588,500.0,1.000000
+Elastic-only neutron (SRIM-only),3,90,Kinetic energy,0.338826,0.661174,2000.0,1.000000
+Elastic-only neutron (SRIM-only),3,90,NRT,0.381863,0.618137,2000.0,1.000000
+Elastic-only neutron (SRIM-only),3,90,arc,0.499440,0.500560,1000.0,1.000000
+Elastic-only neutron (SRIM-only),3,5000,Count,0.044775,0.935811,50000.0,0.017640
+Elastic-only neutron (SRIM-only),3,5000,Kinetic energy,0.277132,0.722868,50000.0,0.388904
+Elastic-only neutron (SRIM-only),3,5000,NRT,0.259899,0.740101,50000.0,0.340263
+Elastic-only neutron (SRIM-only),3,5000,arc,0.199009,0.800991,50000.0,0.136497
+Elastic-only neutron (SRIM-only),3,10000,Count,0.104132,0.895868,20000.0,0.008104
+Elastic-only neutron (SRIM-only),3,10000,Kinetic energy,0.351279,0.648721,50000.0,0.278295
+Elastic-only neutron (SRIM-only),3,10000,NRT,0.335176,0.664824,50000.0,0.240542
+Elastic-only neutron (SRIM-only),3,10000,arc,0.285096,0.714904,50000.0,0.087999
+Elastic-only neutron (Hybrid),3,90,Count,0.438412,0.561588,500.0,1.000000
+Elastic-only neutron (Hybrid),3,90,Kinetic energy,0.338826,0.661174,2000.0,1.000000
+Elastic-only neutron (Hybrid),3,90,NRT,0.381863,0.618137,2000.0,1.000000
+Elastic-only neutron (Hybrid),3,90,arc,0.499440,0.500560,1000.0,1.000000
+Elastic-only neutron (Hybrid),3,5000,Count,0.044775,0.935811,50000.0,0.017640
+Elastic-only neutron (Hybrid),3,5000,Kinetic energy,0.277132,0.722868,50000.0,0.388904
+Elastic-only neutron (Hybrid),3,5000,NRT,0.259899,0.740101,50000.0,0.340263
+Elastic-only neutron (Hybrid),3,5000,arc,0.199009,0.800991,50000.0,0.136497
+Elastic-only neutron (Hybrid),3,10000,Count,0.104132,0.895868,20000.0,0.008104
+Elastic-only neutron (Hybrid),3,10000,Kinetic energy,0.351279,0.648721,50000.0,0.278295
+Elastic-only neutron (Hybrid),3,10000,NRT,0.335176,0.664824,50000.0,0.240542
+Elastic-only neutron (Hybrid),3,10000,arc,0.285096,0.714904,50000.0,0.087999
+Fine 110-bin grid (SRIM-only),3,90,Count,0.498190,0.501810,477.2,1.000000
+Fine 110-bin grid (SRIM-only),3,90,Kinetic energy,0.620757,0.377170,38056.3,1.000000
+Fine 110-bin grid (SRIM-only),3,90,NRT,0.602850,0.391672,38056.3,1.000000
+Fine 110-bin grid (SRIM-only),3,90,arc,0.635604,0.363777,2054.1,1.000000
+Fine 110-bin grid (SRIM-only),3,5000,Count,0.257437,0.731982,38056.3,0.017640
+Fine 110-bin grid (SRIM-only),3,5000,Kinetic energy,0.649991,0.349982,46879.7,0.388904
+Fine 110-bin grid (SRIM-only),3,5000,NRT,0.635471,0.364529,42238.2,0.340263
+Fine 110-bin grid (SRIM-only),3,5000,arc,0.574493,0.425507,42238.2,0.136497
+Fine 110-bin grid (SRIM-only),3,10000,Count,0.402972,0.596819,38056.3,0.008104
+Fine 110-bin grid (SRIM-only),3,10000,Kinetic energy,0.692640,0.298765,46879.7,0.278295
+Fine 110-bin grid (SRIM-only),3,10000,NRT,0.682466,0.310763,46879.7,0.240542
+Fine 110-bin grid (SRIM-only),3,10000,arc,0.643184,0.356141,46879.7,0.087999
+Fine 110-bin grid (Hybrid),3,90,Count,0.498190,0.501810,477.2,1.000000
+Fine 110-bin grid (Hybrid),3,90,Kinetic energy,0.620757,0.377170,38056.3,1.000000
+Fine 110-bin grid (Hybrid),3,90,NRT,0.602850,0.391672,38056.3,1.000000
+Fine 110-bin grid (Hybrid),3,90,arc,0.635604,0.363777,2054.1,1.000000
+Fine 110-bin grid (Hybrid),3,5000,Count,0.257437,0.731982,38056.3,0.017640
+Fine 110-bin grid (Hybrid),3,5000,Kinetic energy,0.649991,0.349982,46879.7,0.388904
+Fine 110-bin grid (Hybrid),3,5000,NRT,0.635471,0.364529,42238.2,0.340263
+Fine 110-bin grid (Hybrid),3,5000,arc,0.574493,0.425507,42238.2,0.136497
+Fine 110-bin grid (Hybrid),3,10000,Count,0.402972,0.596819,38056.3,0.008104
+Fine 110-bin grid (Hybrid),3,10000,Kinetic energy,0.692640,0.298765,46879.7,0.278295
+Fine 110-bin grid (Hybrid),3,10000,NRT,0.682466,0.310763,46879.7,0.240542
+Fine 110-bin grid (Hybrid),3,10000,arc,0.643184,0.356141,46879.7,0.087999
+Linear neutron interp (Hybrid),3,90,Count,0.497832,0.502168,500.0,1.000000
+Linear neutron interp (Hybrid),3,90,Kinetic energy,0.595422,0.404578,50000.0,1.000000
+Linear neutron interp (Hybrid),3,90,NRT,0.586448,0.413552,20000.0,1.000000
+Linear neutron interp (Hybrid),3,90,arc,0.634800,0.365200,2000.0,1.000000
+Linear neutron interp (Hybrid),3,5000,Count,0.234085,0.765915,50000.0,0.017640
+Linear neutron interp (Hybrid),3,5000,Kinetic energy,0.643587,0.356413,50000.0,0.388904
+Linear neutron interp (Hybrid),3,5000,NRT,0.628502,0.371498,50000.0,0.340263
+Linear neutron interp (Hybrid),3,5000,arc,0.561898,0.438102,50000.0,0.136497
+Linear neutron interp (Hybrid),3,10000,Count,0.375357,0.624643,50000.0,0.008104
+Linear neutron interp (Hybrid),3,10000,Kinetic energy,0.688151,0.311849,50000.0,0.278295
+Linear neutron interp (Hybrid),3,10000,NRT,0.677335,0.322665,50000.0,0.240542
+Linear neutron interp (Hybrid),3,10000,arc,0.636138,0.363862,50000.0,0.087999
+0-15 um vs 5-20 um (SRIM-only),16,90,Count,0.494934,0.505066,500.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),16,90,Kinetic energy,0.397819,0.570951,10000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),16,90,NRT,0.436835,0.542856,10000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),16,90,arc,0.594995,0.405005,2000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),16,5000,Count,0.152003,0.842585,20000.0,0.017429
+0-15 um vs 5-20 um (SRIM-only),16,5000,Kinetic energy,0.206302,0.698634,50000.0,0.510786
+0-15 um vs 5-20 um (SRIM-only),16,5000,NRT,0.213329,0.701141,50000.0,0.448255
+0-15 um vs 5-20 um (SRIM-only),16,5000,arc,0.226988,0.712286,50000.0,0.178658
+0-15 um vs 5-20 um (SRIM-only),16,10000,Count,0.194437,0.791512,50000.0,0.008379
+0-15 um vs 5-20 um (SRIM-only),16,10000,Kinetic energy,0.170589,0.710174,50000.0,0.425422
+0-15 um vs 5-20 um (SRIM-only),16,10000,NRT,0.178268,0.712348,50000.0,0.367709
+0-15 um vs 5-20 um (SRIM-only),16,10000,arc,0.196013,0.717027,50000.0,0.134113
+0-15 um vs 5-20 um (Hybrid),16,90,Count,0.494374,0.505626,500.0,1.000000
+0-15 um vs 5-20 um (Hybrid),16,90,Kinetic energy,0.353848,0.620100,10000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),16,90,NRT,0.397083,0.586103,5000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),16,90,arc,0.578225,0.421744,2000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),16,5000,Count,0.126967,0.868017,20000.0,0.018104
+0-15 um vs 5-20 um (Hybrid),16,5000,Kinetic energy,0.134921,0.789097,50000.0,0.548530
+0-15 um vs 5-20 um (Hybrid),16,5000,NRT,0.141116,0.790118,50000.0,0.484679
+0-15 um vs 5-20 um (Hybrid),16,5000,arc,0.156922,0.792740,50000.0,0.197197
+0-15 um vs 5-20 um (Hybrid),16,10000,Count,0.140970,0.846618,50000.0,0.009020
+0-15 um vs 5-20 um (Hybrid),16,10000,Kinetic energy,0.102412,0.805143,50000.0,0.469393
+0-15 um vs 5-20 um (Hybrid),16,10000,NRT,0.108207,0.806633,50000.0,0.409109
+0-15 um vs 5-20 um (Hybrid),16,10000,arc,0.123068,0.807769,50000.0,0.153461
+Elastic-only neutron (SRIM-only),16,90,Count,0.435252,0.564748,500.0,1.000000
+Elastic-only neutron (SRIM-only),16,90,Kinetic energy,0.221874,0.737246,2000.0,1.000000
+Elastic-only neutron (SRIM-only),16,90,NRT,0.271047,0.703487,2000.0,1.000000
+Elastic-only neutron (SRIM-only),16,90,arc,0.447496,0.552504,1000.0,1.000000
+Elastic-only neutron (SRIM-only),16,5000,Count,0.051178,0.946274,10000.0,0.018820
+Elastic-only neutron (SRIM-only),16,5000,Kinetic energy,0.162299,0.837701,50000.0,0.535571
+Elastic-only neutron (SRIM-only),16,5000,NRT,0.158050,0.841950,50000.0,0.473032
+Elastic-only neutron (SRIM-only),16,5000,arc,0.140462,0.859538,50000.0,0.193209
+Elastic-only neutron (SRIM-only),16,10000,Count,0.081493,0.918507,50000.0,0.009244
+Elastic-only neutron (SRIM-only),16,10000,Kinetic energy,0.163791,0.836209,50000.0,0.450042
+Elastic-only neutron (SRIM-only),16,10000,NRT,0.162015,0.837985,50000.0,0.391755
+Elastic-only neutron (SRIM-only),16,10000,arc,0.154907,0.845093,50000.0,0.146897
+Elastic-only neutron (Hybrid),16,90,Count,0.434739,0.565261,500.0,1.000000
+Elastic-only neutron (Hybrid),16,90,Kinetic energy,0.197825,0.717642,2000.0,1.000000
+Elastic-only neutron (Hybrid),16,90,NRT,0.246558,0.693936,2000.0,1.000000
+Elastic-only neutron (Hybrid),16,90,arc,0.434332,0.565640,1000.0,1.000000
+Elastic-only neutron (Hybrid),16,5000,Count,0.071844,0.927198,50000.0,0.019437
+Elastic-only neutron (Hybrid),16,5000,Kinetic energy,0.222570,0.777430,50000.0,0.566976
+Elastic-only neutron (Hybrid),16,5000,NRT,0.218951,0.781049,50000.0,0.503683
+Elastic-only neutron (Hybrid),16,5000,arc,0.199479,0.800521,50000.0,0.209639
+Elastic-only neutron (Hybrid),16,10000,Count,0.126227,0.873773,50000.0,0.009831
+Elastic-only neutron (Hybrid),16,10000,Kinetic energy,0.221738,0.778262,50000.0,0.486916
+Elastic-only neutron (Hybrid),16,10000,NRT,0.221432,0.778568,50000.0,0.426832
+Elastic-only neutron (Hybrid),16,10000,arc,0.216468,0.783532,50000.0,0.164093
+Fine 110-bin grid (SRIM-only),16,90,Count,0.495776,0.504224,430.0,1.000000
+Fine 110-bin grid (SRIM-only),16,90,Kinetic energy,0.375163,0.564972,16527.0,1.000000
+Fine 110-bin grid (SRIM-only),16,90,NRT,0.412789,0.545538,10000.0,1.000000
+Fine 110-bin grid (SRIM-only),16,90,arc,0.580179,0.416076,2000.0,1.000000
+Fine 110-bin grid (SRIM-only),16,5000,Count,0.154338,0.820300,25079.0,0.018820
+Fine 110-bin grid (SRIM-only),16,5000,Kinetic energy,0.212568,0.647462,52031.2,0.535571
+Fine 110-bin grid (SRIM-only),16,5000,NRT,0.218852,0.653318,52031.2,0.473032
+Fine 110-bin grid (SRIM-only),16,5000,arc,0.229266,0.676572,52031.2,0.193209
+Fine 110-bin grid (SRIM-only),16,10000,Count,0.197365,0.762179,52031.2,0.009244
+Fine 110-bin grid (SRIM-only),16,10000,Kinetic energy,0.188536,0.640350,64094.7,0.450042
+Fine 110-bin grid (SRIM-only),16,10000,NRT,0.195378,0.645038,64094.7,0.391755
+Fine 110-bin grid (SRIM-only),16,10000,arc,0.207883,0.659924,64094.7,0.146897
+Fine 110-bin grid (Hybrid),16,90,Count,0.495281,0.504719,430.0,1.000000
+Fine 110-bin grid (Hybrid),16,90,Kinetic energy,0.336324,0.611721,10000.0,1.000000
+Fine 110-bin grid (Hybrid),16,90,NRT,0.378696,0.583219,5249.6,1.000000
+Fine 110-bin grid (Hybrid),16,90,arc,0.565351,0.431055,2000.0,1.000000
+Fine 110-bin grid (Hybrid),16,5000,Count,0.131482,0.843193,25079.0,0.019437
+Fine 110-bin grid (Hybrid),16,5000,Kinetic energy,0.150578,0.728173,52031.2,0.566976
+Fine 110-bin grid (Hybrid),16,5000,NRT,0.156302,0.731558,52031.2,0.503683
+Fine 110-bin grid (Hybrid),16,5000,arc,0.169062,0.742797,52031.2,0.209639
+Fine 110-bin grid (Hybrid),16,10000,Count,0.152037,0.802441,52031.2,0.009831
+Fine 110-bin grid (Hybrid),16,10000,Kinetic energy,0.123631,0.730859,52031.2,0.486916
+Fine 110-bin grid (Hybrid),16,10000,NRT,0.129353,0.734302,52031.2,0.426832
+Fine 110-bin grid (Hybrid),16,10000,arc,0.142924,0.742929,52031.2,0.164093
+Linear neutron interp (Hybrid),16,90,Count,0.494159,0.505841,500.0,1.000000
+Linear neutron interp (Hybrid),16,90,Kinetic energy,0.336324,0.636525,10000.0,1.000000
+Linear neutron interp (Hybrid),16,90,NRT,0.378084,0.603802,5000.0,1.000000
+Linear neutron interp (Hybrid),16,90,arc,0.565362,0.434610,2000.0,1.000000
+Linear neutron interp (Hybrid),16,5000,Count,0.122663,0.872067,20000.0,0.019437
+Linear neutron interp (Hybrid),16,5000,Kinetic energy,0.143885,0.782131,50000.0,0.566976
+Linear neutron interp (Hybrid),16,5000,NRT,0.149651,0.783164,50000.0,0.503683
+Linear neutron interp (Hybrid),16,5000,arc,0.163410,0.787160,50000.0,0.209639
+Linear neutron interp (Hybrid),16,10000,Count,0.146529,0.840888,50000.0,0.009831
+Linear neutron interp (Hybrid),16,10000,Kinetic energy,0.115133,0.795252,50000.0,0.486916
+Linear neutron interp (Hybrid),16,10000,NRT,0.120727,0.796494,50000.0,0.426832
+Linear neutron interp (Hybrid),16,10000,arc,0.134575,0.798046,50000.0,0.164093
+0-15 um vs 5-20 um (SRIM-only),20,90,Count,0.499159,0.500841,500.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),20,90,Kinetic energy,0.452425,0.514369,10000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),20,90,NRT,0.487717,0.492554,10000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),20,90,arc,0.609328,0.390672,2000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),20,5000,Count,0.187740,0.810512,50000.0,0.017817
+0-15 um vs 5-20 um (SRIM-only),20,5000,Kinetic energy,0.327590,0.560749,50000.0,0.469297
+0-15 um vs 5-20 um (SRIM-only),20,5000,NRT,0.336191,0.567317,50000.0,0.408475
+0-15 um vs 5-20 um (SRIM-only),20,5000,arc,0.340351,0.597250,50000.0,0.161524
+0-15 um vs 5-20 um (SRIM-only),20,10000,Count,0.271630,0.720775,50000.0,0.007997
+0-15 um vs 5-20 um (SRIM-only),20,10000,Kinetic energy,0.293235,0.557425,50000.0,0.370816
+0-15 um vs 5-20 um (SRIM-only),20,10000,NRT,0.304986,0.562571,50000.0,0.316828
+0-15 um vs 5-20 um (SRIM-only),20,10000,arc,0.323097,0.578490,50000.0,0.113094
+0-15 um vs 5-20 um (Hybrid),20,90,Count,0.498160,0.501838,500.0,1.000000
+0-15 um vs 5-20 um (Hybrid),20,90,Kinetic energy,0.351053,0.622169,10000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),20,90,NRT,0.394371,0.589311,10000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),20,90,arc,0.574392,0.425328,2000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),20,5000,Count,0.141534,0.856450,20000.0,0.019013
+0-15 um vs 5-20 um (Hybrid),20,5000,Kinetic energy,0.142944,0.780469,50000.0,0.555255
+0-15 um vs 5-20 um (Hybrid),20,5000,NRT,0.151801,0.781588,50000.0,0.489743
+0-15 um vs 5-20 um (Hybrid),20,5000,arc,0.172077,0.780996,50000.0,0.200205
+0-15 um vs 5-20 um (Hybrid),20,10000,Count,0.168413,0.824606,50000.0,0.009144
+0-15 um vs 5-20 um (Hybrid),20,10000,Kinetic energy,0.118213,0.773946,100000.0,0.472188
+0-15 um vs 5-20 um (Hybrid),20,10000,NRT,0.116112,0.776540,50000.0,0.410174
+0-15 um vs 5-20 um (Hybrid),20,10000,arc,0.135249,0.785569,50000.0,0.153712
+Elastic-only neutron (SRIM-only),20,90,Count,0.438635,0.561365,500.0,1.000000
+Elastic-only neutron (SRIM-only),20,90,Kinetic energy,0.252476,0.707377,2000.0,1.000000
+Elastic-only neutron (SRIM-only),20,90,NRT,0.302816,0.669116,2000.0,1.000000
+Elastic-only neutron (SRIM-only),20,90,arc,0.465803,0.534024,1000.0,1.000000
+Elastic-only neutron (SRIM-only),20,5000,Count,0.026951,0.955542,10000.0,0.017978
+Elastic-only neutron (SRIM-only),20,5000,Kinetic energy,0.110419,0.882452,50000.0,0.493039
+Elastic-only neutron (SRIM-only),20,5000,NRT,0.103140,0.891593,50000.0,0.431067
+Elastic-only neutron (SRIM-only),20,5000,arc,0.082288,0.908568,50000.0,0.171622
+Elastic-only neutron (SRIM-only),20,10000,Count,0.035104,0.940355,20000.0,0.008395
+Elastic-only neutron (SRIM-only),20,10000,Kinetic energy,0.129138,0.865192,200000.0,0.400931
+Elastic-only neutron (SRIM-only),20,10000,NRT,0.118504,0.873642,200000.0,0.344572
+Elastic-only neutron (SRIM-only),20,10000,arc,0.097522,0.894198,50000.0,0.124616
+Elastic-only neutron (Hybrid),20,90,Count,0.437739,0.562260,500.0,1.000000
+Elastic-only neutron (Hybrid),20,90,Kinetic energy,0.197677,0.700537,2000.0,1.000000
+Elastic-only neutron (Hybrid),20,90,NRT,0.248370,0.674426,1000.0,1.000000
+Elastic-only neutron (Hybrid),20,90,arc,0.438396,0.558841,1000.0,1.000000
+Elastic-only neutron (Hybrid),20,5000,Count,0.061324,0.920284,50000.0,0.019052
+Elastic-only neutron (Hybrid),20,5000,Kinetic energy,0.251405,0.748595,50000.0,0.564963
+Elastic-only neutron (Hybrid),20,5000,NRT,0.244987,0.755013,50000.0,0.499838
+Elastic-only neutron (Hybrid),20,5000,arc,0.216643,0.783357,50000.0,0.205779
+Elastic-only neutron (Hybrid),20,10000,Count,0.110516,0.889484,50000.0,0.009425
+Elastic-only neutron (Hybrid),20,10000,Kinetic energy,0.254956,0.745044,50000.0,0.485452
+Elastic-only neutron (Hybrid),20,10000,NRT,0.252499,0.747501,50000.0,0.423346
+Elastic-only neutron (Hybrid),20,10000,arc,0.240604,0.759396,50000.0,0.160446
+Fine 110-bin grid (SRIM-only),20,90,Count,0.498395,0.501560,430.0,1.000000
+Fine 110-bin grid (SRIM-only),20,90,Kinetic energy,0.433602,0.500811,14890.7,1.000000
+Fine 110-bin grid (SRIM-only),20,90,NRT,0.464279,0.488624,14890.7,1.000000
+Fine 110-bin grid (SRIM-only),20,90,arc,0.598865,0.393192,2279.8,1.000000
+Fine 110-bin grid (SRIM-only),20,5000,Count,0.198000,0.777967,14890.7,0.017978
+Fine 110-bin grid (SRIM-only),20,5000,Kinetic energy,0.267540,0.568593,42238.2,0.493039
+Fine 110-bin grid (SRIM-only),20,5000,NRT,0.277458,0.574595,42238.2,0.431067
+Fine 110-bin grid (SRIM-only),20,5000,arc,0.294689,0.599903,42238.2,0.171622
+Fine 110-bin grid (SRIM-only),20,10000,Count,0.269773,0.693760,42238.2,0.008395
+Fine 110-bin grid (SRIM-only),20,10000,Kinetic energy,0.226964,0.564881,42238.2,0.400931
+Fine 110-bin grid (SRIM-only),20,10000,NRT,0.238418,0.569908,42238.2,0.344572
+Fine 110-bin grid (SRIM-only),20,10000,arc,0.264835,0.582708,42238.2,0.124616
+Fine 110-bin grid (Hybrid),20,90,Count,0.497531,0.502420,430.0,1.000000
+Fine 110-bin grid (Hybrid),20,90,Kinetic energy,0.341227,0.593442,14890.7,1.000000
+Fine 110-bin grid (Hybrid),20,90,NRT,0.383908,0.567173,5826.4,1.000000
+Fine 110-bin grid (Hybrid),20,90,arc,0.567737,0.424111,1850.7,1.000000
+Fine 110-bin grid (Hybrid),20,5000,Count,0.160576,0.816243,14890.7,0.019052
+Fine 110-bin grid (Hybrid),20,5000,Kinetic energy,0.164425,0.683195,119810.8,0.564963
+Fine 110-bin grid (Hybrid),20,5000,NRT,0.151845,0.687413,119810.8,0.499838
+Fine 110-bin grid (Hybrid),20,5000,arc,0.165245,0.703782,34288.4,0.205779
+Fine 110-bin grid (Hybrid),20,10000,Count,0.187524,0.756577,34288.4,0.009425
+Fine 110-bin grid (Hybrid),20,10000,Kinetic energy,0.204713,0.676197,119810.8,0.485452
+Fine 110-bin grid (Hybrid),20,10000,NRT,0.193350,0.680145,119810.8,0.423346
+Fine 110-bin grid (Hybrid),20,10000,arc,0.161543,0.690883,119810.8,0.160446
+Linear neutron interp (Hybrid),20,90,Count,0.497159,0.502839,500.0,1.000000
+Linear neutron interp (Hybrid),20,90,Kinetic energy,0.337788,0.625533,10000.0,1.000000
+Linear neutron interp (Hybrid),20,90,NRT,0.381930,0.592671,5000.0,1.000000
+Linear neutron interp (Hybrid),20,90,arc,0.567595,0.432155,2000.0,1.000000
+Linear neutron interp (Hybrid),20,5000,Count,0.151181,0.842930,20000.0,0.019052
+Linear neutron interp (Hybrid),20,5000,Kinetic energy,0.115050,0.780960,50000.0,0.564963
+Linear neutron interp (Hybrid),20,5000,NRT,0.123615,0.783372,50000.0,0.499838
+Linear neutron interp (Hybrid),20,5000,arc,0.146246,0.792644,50000.0,0.205779
+Linear neutron interp (Hybrid),20,10000,Count,0.162240,0.823424,50000.0,0.009425
+Linear neutron interp (Hybrid),20,10000,Kinetic energy,0.145310,0.772774,100000.0,0.485452
+Linear neutron interp (Hybrid),20,10000,NRT,0.135681,0.774659,100000.0,0.423346
+Linear neutron interp (Hybrid),20,10000,arc,0.110438,0.782224,50000.0,0.160446
+0-15 um vs 5-20 um (SRIM-only),30,90,Count,0.500521,0.499479,500.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),30,90,Kinetic energy,0.344287,0.531555,5000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),30,90,NRT,0.399039,0.505267,5000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),30,90,arc,0.588868,0.395667,2000.0,1.000000
+0-15 um vs 5-20 um (SRIM-only),30,5000,Count,0.136252,0.842096,20000.0,0.016796
+0-15 um vs 5-20 um (SRIM-only),30,5000,Kinetic energy,0.253489,0.618623,200000.0,0.551002
+0-15 um vs 5-20 um (SRIM-only),30,5000,NRT,0.232619,0.628690,200000.0,0.482723
+0-15 um vs 5-20 um (SRIM-only),30,5000,arc,0.178053,0.662598,200000.0,0.190893
+0-15 um vs 5-20 um (SRIM-only),30,10000,Count,0.178437,0.775512,50000.0,0.008331
+0-15 um vs 5-20 um (SRIM-only),30,10000,Kinetic energy,0.294102,0.600991,200000.0,0.479448
+0-15 um vs 5-20 um (SRIM-only),30,10000,NRT,0.274142,0.610672,200000.0,0.414003
+0-15 um vs 5-20 um (SRIM-only),30,10000,arc,0.228914,0.636036,200000.0,0.150977
+0-15 um vs 5-20 um (Hybrid),30,90,Count,0.498417,0.501575,500.0,1.000000
+0-15 um vs 5-20 um (Hybrid),30,90,Kinetic energy,0.190179,0.622045,5000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),30,90,NRT,0.242857,0.597759,2000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),30,90,arc,0.499460,0.449593,2000.0,1.000000
+0-15 um vs 5-20 um (Hybrid),30,5000,Count,0.069640,0.873383,100000.0,0.019313
+0-15 um vs 5-20 um (Hybrid),30,5000,Kinetic energy,0.347019,0.652981,100000.0,0.705110
+0-15 um vs 5-20 um (Hybrid),30,5000,NRT,0.336739,0.663261,100000.0,0.639228
+0-15 um vs 5-20 um (Hybrid),30,5000,arc,0.300919,0.699081,100000.0,0.289072
+0-15 um vs 5-20 um (Hybrid),30,10000,Count,0.138123,0.844371,100000.0,0.010791
+0-15 um vs 5-20 um (Hybrid),30,10000,Kinetic energy,0.367180,0.632820,100000.0,0.657643
+0-15 um vs 5-20 um (Hybrid),30,10000,NRT,0.360042,0.639958,100000.0,0.590820
+0-15 um vs 5-20 um (Hybrid),30,10000,arc,0.339789,0.660211,100000.0,0.253654
+Elastic-only neutron (SRIM-only),30,90,Count,0.440476,0.559485,500.0,1.000000
+Elastic-only neutron (SRIM-only),30,90,Kinetic energy,0.225133,0.688893,2000.0,1.000000
+Elastic-only neutron (SRIM-only),30,90,NRT,0.277669,0.662888,2000.0,1.000000
+Elastic-only neutron (SRIM-only),30,90,arc,0.458190,0.534081,1000.0,1.000000
+Elastic-only neutron (SRIM-only),30,5000,Count,0.052223,0.940297,10000.0,0.017287
+Elastic-only neutron (SRIM-only),30,5000,Kinetic energy,0.195675,0.781972,50000.0,0.533140
+Elastic-only neutron (SRIM-only),30,5000,NRT,0.186373,0.795814,50000.0,0.466755
+Elastic-only neutron (SRIM-only),30,5000,arc,0.161906,0.831191,50000.0,0.185445
+Elastic-only neutron (SRIM-only),30,10000,Count,0.072000,0.928000,50000.0,0.008509
+Elastic-only neutron (SRIM-only),30,10000,Kinetic energy,0.193054,0.765710,50000.0,0.455841
+Elastic-only neutron (SRIM-only),30,10000,NRT,0.186779,0.777564,50000.0,0.392922
+Elastic-only neutron (SRIM-only),30,10000,arc,0.174541,0.802276,50000.0,0.143400
+Elastic-only neutron (Hybrid),30,90,Count,0.438662,0.561161,500.0,1.000000
+Elastic-only neutron (Hybrid),30,90,Kinetic energy,0.291509,0.580797,100000.0,1.000000
+Elastic-only neutron (Hybrid),30,90,NRT,0.249154,0.573602,100000.0,1.000000
+Elastic-only neutron (Hybrid),30,90,arc,0.387879,0.533001,1000.0,1.000000
+Elastic-only neutron (Hybrid),30,5000,Count,0.133632,0.866368,50000.0,0.019458
+Elastic-only neutron (Hybrid),30,5000,Kinetic energy,0.433415,0.566585,100000.0,0.680863
+Elastic-only neutron (Hybrid),30,5000,NRT,0.423559,0.576441,100000.0,0.614238
+Elastic-only neutron (Hybrid),30,5000,arc,0.395915,0.604085,50000.0,0.272606
+Elastic-only neutron (Hybrid),30,10000,Count,0.220892,0.779108,50000.0,0.010631
+Elastic-only neutron (Hybrid),30,10000,Kinetic energy,0.431381,0.568619,100000.0,0.627587
+Elastic-only neutron (Hybrid),30,10000,NRT,0.426573,0.573427,100000.0,0.560386
+Elastic-only neutron (Hybrid),30,10000,arc,0.412080,0.587920,100000.0,0.234756
+Fine 110-bin grid (SRIM-only),30,90,Count,0.500854,0.499028,477.2,1.000000
+Fine 110-bin grid (SRIM-only),30,90,Kinetic energy,0.368148,0.533112,6466.7,1.000000
+Fine 110-bin grid (SRIM-only),30,90,NRT,0.417999,0.511129,5826.4,1.000000
+Fine 110-bin grid (SRIM-only),30,90,arc,0.588738,0.393079,2000.0,1.000000
+Fine 110-bin grid (SRIM-only),30,5000,Count,0.158386,0.820420,22596.0,0.017287
+Fine 110-bin grid (SRIM-only),30,5000,Kinetic energy,0.183086,0.630022,223959.9,0.533140
+Fine 110-bin grid (SRIM-only),30,5000,NRT,0.182221,0.639266,50000.0,0.466755
+Fine 110-bin grid (SRIM-only),30,5000,arc,0.200972,0.666207,50000.0,0.185445
+Fine 110-bin grid (SRIM-only),30,10000,Count,0.200743,0.762018,50000.0,0.008509
+Fine 110-bin grid (SRIM-only),30,10000,Kinetic energy,0.219489,0.618938,163807.3,0.455841
+Fine 110-bin grid (SRIM-only),30,10000,NRT,0.199326,0.628100,163807.3,0.392922
+Fine 110-bin grid (SRIM-only),30,10000,arc,0.176485,0.648400,50000.0,0.143400
+Fine 110-bin grid (Hybrid),30,90,Count,0.499059,0.500791,477.2,1.000000
+Fine 110-bin grid (Hybrid),30,90,Kinetic energy,0.274011,0.510498,132976.5,1.000000
+Fine 110-bin grid (Hybrid),30,90,NRT,0.268762,0.500990,3839.6,1.000000
+Fine 110-bin grid (Hybrid),30,90,arc,0.510661,0.422058,1667.5,1.000000
+Fine 110-bin grid (Hybrid),30,5000,Count,0.083925,0.821013,132976.5,0.019458
+Fine 110-bin grid (Hybrid),30,5000,Kinetic energy,0.439737,0.551563,132976.5,0.680863
+Fine 110-bin grid (Hybrid),30,5000,NRT,0.421928,0.566985,132976.5,0.614238
+Fine 110-bin grid (Hybrid),30,5000,arc,0.363691,0.615976,132976.5,0.272606
+Fine 110-bin grid (Hybrid),30,10000,Count,0.158172,0.759927,132976.5,0.010631
+Fine 110-bin grid (Hybrid),30,10000,Kinetic energy,0.476755,0.517574,132976.5,0.627587
+Fine 110-bin grid (Hybrid),30,10000,NRT,0.462488,0.530555,132976.5,0.560386
+Fine 110-bin grid (Hybrid),30,10000,arc,0.423212,0.565629,132976.5,0.234756
+Linear neutron interp (Hybrid),30,90,Count,0.498083,0.501872,500.0,1.000000
+Linear neutron interp (Hybrid),30,90,Kinetic energy,0.214431,0.636445,5000.0,1.000000
+Linear neutron interp (Hybrid),30,90,NRT,0.267529,0.609039,5000.0,1.000000
+Linear neutron interp (Hybrid),30,90,arc,0.509919,0.455617,2000.0,1.000000
+Linear neutron interp (Hybrid),30,5000,Count,0.074458,0.876590,20000.0,0.019458
+Linear neutron interp (Hybrid),30,5000,Kinetic energy,0.310728,0.689272,100000.0,0.680863
+Linear neutron interp (Hybrid),30,5000,NRT,0.298762,0.701143,100000.0,0.614238
+Linear neutron interp (Hybrid),30,5000,arc,0.259144,0.733722,100000.0,0.272606
+Linear neutron interp (Hybrid),30,10000,Count,0.106368,0.839393,100000.0,0.010631
+Linear neutron interp (Hybrid),30,10000,Kinetic energy,0.336267,0.663733,100000.0,0.627587
+Linear neutron interp (Hybrid),30,10000,NRT,0.327507,0.672493,100000.0,0.560386
+Linear neutron interp (Hybrid),30,10000,arc,0.303418,0.696582,100000.0,0.234756
